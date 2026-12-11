@@ -1,0 +1,7 @@
+>>>>>>>>>>>>>>>>>>>>>> Atenção <<<<<<<<<<<<<<<<<<<<<<<<
+
+- Para funcionar corretamente é necessário ter instalado na maquina pelo menos o java 17.
+
+- Para executar tem duas formas escolhar uma:
+1 - clicar duas vezes no arquivo executar_gerador.bat
+2 - no CMD (prompt de comando) navegue até esta pasta e execute o comando: java -jar gerador-protocolo-financeiro.jar
